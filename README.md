@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://sipracorporation.com/assets/n2-iAW8mHF5.png" width="160" alt="SipraFusion Logo"/>
-
 # SipraFusion
 
 ### Engineering Digital Solutions for Modern Businesses
